@@ -1,0 +1,1 @@
+![Test image](https://relianceinfo-my.sharepoint.com/:i:/g/personal/idam_relianceinfosystems_com/EZP278NiPvhPsQOEfCJH0zsB47eRO1ca7Zj17Zng-MpvCA?e=IMnbqy)Welcome to the Intune-wallpaper-lockscreen-set-up wiki!
